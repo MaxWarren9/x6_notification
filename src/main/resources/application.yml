@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: x6_notification
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+    virtual-host: x6_vhost
+app:
+  rabbitmq:
+    queue: x6.order.queue
+    exchange: x6.exchange
